@@ -1,0 +1,10 @@
+{
+  "name": "stubcheck",
+  "description": "Which of your SQL has never been run by a real database? A stubbed test suite returns the rows you wrote yourself, so a syntax error, a missing column, a wrong type and a bad index all pass while the suite stays green.",
+  "version": "1.0.0",
+  "keywords": ["sql", "database", "testing", "postgres", "claude-code"],
+  "license": "MIT",
+  "author": { "name": "Varun S.", "url": "https://github.com/varun642002" },
+  "homepage": "https://github.com/varun642002/stubcheck",
+  "icon": "./.claude-plugin/icon.png"
+}

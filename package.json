@@ -1,0 +1,17 @@
+{
+  "name": "@varun642002/stubcheck",
+  "version": "1.0.0",
+  "description": "Which of your SQL has never been run by a real database? A stubbed suite returns the rows you wrote, so a syntax error, a missing column and a bad index all pass.",
+  "type": "module",
+  "license": "MIT",
+  "author": "varun642002",
+  "bin": { "stubcheck": "bin/stubcheck.mjs" },
+  "homepage": "https://github.com/varun642002/stubcheck",
+  "repository": { "type": "git", "url": "https://github.com/varun642002/stubcheck.git" },
+  "bugs": { "url": "https://github.com/varun642002/stubcheck/issues" },
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/smoke.mjs" },
+  "keywords": ["claude", "claude-code", "sql", "database", "testing", "postgres", "plugin"],
+  "files": ["bin", "lib", "skills", ".claude-plugin", "README.md", "LICENSE"],
+  "dependencies": {}
+}
